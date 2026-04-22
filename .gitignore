@@ -1,0 +1,51 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Maven / Gradle
+target/
+build/
+.gradle/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# Env / secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+# Docker
+docker-data/
+volumes/
+
+# Generated
+out/
+bin/
+
+# Draw.io temp / exports
+*.tmp
+*.bak
+
+# Optional local config
+application-local.yml
+application-dev-local.yml

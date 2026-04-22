@@ -1,0 +1,23 @@
+server:
+  port: 8222
+
+spring:
+  application:
+    name: gateway-service
+  config:
+    import: ""
+  cloud:
+    gateway:
+      routes:
+        - id: customer-service
+          uri: http://localhost:8090
+          predicates:
+            - Path=/api/v1/customers,/api/v1/customers/**
+
+management:
+  tracing:
+    sampling:
+      probability: 1.0
+  zipkin:
+    tracing:
+      endpoint: http://localhost:9411/api/v2/spans

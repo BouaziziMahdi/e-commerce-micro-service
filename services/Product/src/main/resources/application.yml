@@ -1,0 +1,5 @@
+spring:
+  config:
+    import: optional:configserver:http://localhost:8888   #houni bch ye3ref meni yel9a config server
+  application:
+    name: product-service #eli lezem yelpa fih fih file bel essem hetha product-service.yml

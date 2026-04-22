@@ -1,0 +1,26 @@
+server:
+  port: 8040
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://mongos:mongos@localhost:27017/notification?authSource=admin
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+
+  mail:
+    host: localhost
+    port: 1025
+management:
+    endpoints:
+      web:
+        exposure:
+          include: health,info
+    endpoint:
+      health:
+        show-details: always
